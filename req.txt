@@ -1,0 +1,22 @@
+# Core LangChain ecosystem
+langchain
+langchain-community
+langchain-core
+
+# OpenAI-compatible client
+openai
+
+python-dotenv
+jinja2
+
+# PDF loading
+pypdf
+
+# Web UI
+gradio
+flask
+
+
+fastapi
+uvicorn
+
